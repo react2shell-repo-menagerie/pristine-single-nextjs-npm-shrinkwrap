@@ -1,0 +1,17 @@
+{
+  "name": "single-nextjs-npm-shrinkwrap",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "dependencies": {
+    "next": "15.1.9",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
