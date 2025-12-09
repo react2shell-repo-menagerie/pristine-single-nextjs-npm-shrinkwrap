@@ -1,8 +1,27 @@
 export default function Home() {
   return (
     <main style={{ padding: '2rem' }}>
-      <h1>CVE-2025-66478 npm-shrinkwrap.json Test</h1>
+      <h1>CVE-2025-66478 npm-shrinkwrap.json Test (Npm)</h1>
       <p>This application tests the npm-shrinkwrap.json precedence failure scenario.</p>
+
+      <div style={{ marginTop: '2rem' }}>
+        <h2>Test Commands:</h2>
+        <ul>
+          <li><code>npm test</code> - Check for vulnerabilities</li>
+          <li><code>npm run fix</code> - Apply security patches</li>
+        </ul>
+      </div>
+
+      <div style={{ marginTop: '2rem' }}>
+        <h3>Package Versions:</h3>
+        <pre style={{ background: '#f0f0f0', padding: '1rem', borderRadius: '4px' }}>
+{JSON.stringify({
+  next: process.env.npm_package_dependencies_next || 'unknown',
+  react: process.env.npm_package_dependencies_react || 'unknown',
+  'react-dom': process.env.npm_package_dependencies_react_dom || 'unknown',
+}, null, 2)}
+        </pre>
+      </div>
 
       <div style={{ marginTop: '2rem', padding: '1rem', background: '#fff3cd', borderRadius: '4px', border: '1px solid #ffc107' }}>
         <h2>Test Scenario: FIX FAILURE</h2>
@@ -30,14 +49,6 @@ export default function Home() {
           <li>Takes precedence when both files exist</li>
           <li>Is included in published npm packages (unlike package-lock.json)</li>
           <li>Often used for library authors to lock dependencies</li>
-        </ul>
-      </div>
-
-      <div style={{ marginTop: '2rem' }}>
-        <h2>Test Commands:</h2>
-        <ul>
-          <li><code>npm test</code> - Check for vulnerabilities (should detect shrinkwrap issue)</li>
-          <li><code>npm run fix</code> - Apply security patches (must update shrinkwrap)</li>
         </ul>
       </div>
 

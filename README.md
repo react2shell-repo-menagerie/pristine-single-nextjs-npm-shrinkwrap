@@ -3,7 +3,7 @@
 This project contains pristine versions of React/Next.js packages without any known vulnerabilities.
 
 ## Project Type
-Next.js app with npm-shrinkwrap.json - shrinkwrap takes precedence and pins vulnerable version despite package.json fix
+This project contains pristine versions of React/Next.js packages without any known vulnerabilities.
 
 ## Variant: pristine
 
